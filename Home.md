@@ -3,8 +3,8 @@ Proyecto para la materia Ingeniería de Software II - UNLP
 ***
 
 ## Información del proyecto
-* Nombre: Tiempos Compartidos
-* Objetivo: Crear una plataforma web para manejar un sistema al estilo tiempos compartidos
+* Nombre: Home Switch Home
+* Objetivo: Crear una aplicación web para manejar un sistema al estilo tiempos compartidos
 * Tipo de aplicación: Web
 * Metodología de trabajo: Scrum
 
