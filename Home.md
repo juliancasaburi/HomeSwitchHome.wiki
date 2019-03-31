@@ -1,4 +1,4 @@
-# tiemposCompartidos_is2
+# HomeSwitchHome
 Proyecto para la materia Ingeniería de Software II - UNLP
 ***
 
