@@ -1,10 +1,11 @@
 # HomeSwitchHome
 Proyecto para la materia Ingeniería de Software II - UNLP
+
 ***
 
 ## Información del proyecto
 * Nombre: Home Switch Home
-* Objetivo: Crear una aplicación web para manejar un sistema al estilo tiempos compartidos
+* Objetivo: Crear una aplicación para gestionar un sistema al estilo tiempos compartidos
 * Tipo de aplicación: Web
 * Metodología de trabajo: Scrum
 
@@ -20,7 +21,7 @@ N°: 11
 
 * Casaburi, Julián  
 juliancasaburi@gmail.com  
-Rol: Desarrollador
+Rol: Scrum Master, desarrollador
 
 * Motta, Lucas  
 mottalucasd@gmail.com  
