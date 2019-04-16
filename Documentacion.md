@@ -7,4 +7,4 @@ Se encuentran en el proyecto Grupo 11 de Pivotal Tracker
 [Proyecto en Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2319675)
 
 ### Correcciones de la primera entrega:
-* [SRS v1.1](https://drive.google.com/file/d/1lBcExMSzKuQICaek5gzg_boHr0HsIP6C/view?usp=sharing)
+* [SRS v1.1](https://drive.google.com/file/d/1INKoB6kskvSpCU3eUSBfnhSH36qyKsu0/view?usp=sharing)
