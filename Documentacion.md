@@ -20,3 +20,9 @@ Se encuentran en el proyecto Grupo 11 de Pivotal Tracker
 2.  [PGP](https://drive.google.com/file/d/1q-4oD-_29HEldqDQmAeSgizx2WYgWWwJ/view?usp=sharing)
 3.  [DER](https://drive.google.com/file/d/1uvqHVvS4E8_T0kj46z73UjZSFCltRImy/view?usp=sharing)
 
+### Correcciones de la segunda entrega:
+* [PGP v1.1](https://drive.google.com/file/d/1SBTjYeQ0hQmpQJCRQl_fSh557uwNoas2/view?usp=sharing)
+* [DER v2](https://drive.google.com/file/d/1-2hYLHZ9gZME2n_DU_rBMobbonouNDAj/view?usp=sharing)
+
+
+
