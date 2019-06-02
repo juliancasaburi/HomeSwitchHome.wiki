@@ -4,6 +4,10 @@ Proyecto para la materia Ingeniería de Software II - UNLP
 ***
 
 ## Información del proyecto
+
+[Definición del proyecto](https://drive.google.com/file/d/13uHtPPkaTzHfVx_al_S1Ab0rPv3ddqpe/view?usp=sharing)
+
+
 * Nombre: Home Switch Home
 * Objetivo: Crear una aplicación para gestionar un sistema al estilo tiempos compartidos
 * Tipo de aplicación: Web
