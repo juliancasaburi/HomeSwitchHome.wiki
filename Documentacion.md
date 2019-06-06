@@ -27,5 +27,8 @@ Se encuentran en el proyecto Grupo 11 de Pivotal Tracker
 ## DEMO 1
 * [DER para la DEMO 1](https://drive.google.com/file/d/1AZ26ht_QxkReEPRRoFZDrGrxmEbGHWvg/view?usp=sharing)
 
+## DEMO 2
+* [DTE Subasta](https://drive.google.com/file/d/1WaSM14CIgcrTC44Ghbup1xGujBGt1D8z/view?usp=sharing)
+
 
 
