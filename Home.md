@@ -23,14 +23,14 @@ N°: 11
 
 ### Integrantes:  
 
-* Rudz, Axel Germán  
-axel.rudz@gmail.com  
-Rol: Scrum Master, desarrollador
-
 * Casaburi, Julián  
 juliancasaburi@gmail.com  
-Rol: Desarrollador
+Rol: Scrum Master(Demo 1), desarrollador
+
+* Rudz, Axel Germán  
+axel.rudz@gmail.com  
+Rol: Scrum Master(Demo 2), desarrollador
 
 * Motta, Lucas  
 mottalucasd@gmail.com  
-Rol: Desarrollador  
+Rol: Scrum Master(Demo 3), desarrollador  
